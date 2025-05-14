@@ -5,7 +5,7 @@
 ## Introduction
 `rfoMM.bas` (v0.20) provides essential structured memory management for RFO BASIC! data structures (Bundles, Lists). It solves the ambiguity of RFO BASIC!'s numeric pointer system by introducing unique, string-based Memory Addresses (`MM_ADDRESS$`), allowing for safer and more robust data management.
 
-[[Documentation](https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/FULL_DOCUMENTATION.pdf)]
+[[Full Documentation](https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/FULL_DOCUMENTATION.pdf)]
 [[API Cheat Sheet](https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/API_CHEAT_SHEET.pdf)]
 [[Changelog](https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/CHANGELOG.md)]
 

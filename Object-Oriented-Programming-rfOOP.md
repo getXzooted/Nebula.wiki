@@ -7,8 +7,8 @@ The `rfOOP` Framework is a core pillar of Project Nebula. Its aim is to introduc
 ## Core Concepts (Foundational & Planned)
 
 * **Classes & Objects:**
-    * **Classes** will serve as blueprints for creating objects, defining a set of properties and behaviors. (Conceptual equivalent to `CREATE_CLASS()` from v0.1, which set up a bundle with predefined keys like "NAME", "INDEX", "TYPE", "CLASS VARIABLES", etc.).
-    * **Objects** will be instances of classes, each with its own state. (Conceptual equivalent to `CREATE_OBJECT(class_ref)` from v0.1, which would clone a class structure and initialize object-specific variables).
+    * **Classes** will serve as blueprints for creating objects, defining a set of properties and behaviors. (Such as `CREATE_CLASS()` from v0.1, which set up a bundle with predefined keys like "NAME", "INDEX", "TYPE", "CLASS VARIABLES", etc.).
+    * **Objects** will be instances of classes, each with its own state. (Such as `CREATE_OBJECT(class_ref)` from v0.1, which would clone a class structure and initialize object-specific variables).
 
 * **Properties & Attributes:**
     * Objects will encapsulate data through **attributes** (values associated with object properties). (Reflected in v0.1 functions like `ADD_PROPERTY$`, `MODIFY_ATTRIBUTE$`, `GET_ATTRIBUTE$`).
@@ -24,12 +24,12 @@ The `rfOOP` Framework is a core pillar of Project Nebula. Its aim is to introduc
     * The ability for classes to inherit properties and methods from parent classes is a long-term goal to promote code reuse.
 
 * **Event System Integration:**
-    * `rfOOP` will likely be tightly integrated with an event system (foundational elements seen in v0.1 `EVENTS` class: `LOG_EVENT$`, `CREATE_TRIGGER$`, `ON_EVENT$`). This allows objects to emit and respond to events, facilitating communication and decoupling components.
+    * `Nebula` will be tightly integrated with an event system (foundational elements in v0.1 `EVENTS` class: `LOG_EVENT$`, `CREATE_TRIGGER$`, `ON_EVENT$`). This allows objects to emit and respond to events, facilitating communication and decoupling components.
 
 ## Key Functional Areas (Based on v0.1 Foundations & v2 Goals)
 
 * **Initialization:**
-    * Setting up the `rfOOP` environment, likely including its own core class and integration with `rfoMM`. (e.g., `INIT_rfOOP()` in v0.1).
+    * Setting up the `rfOOP` environment, including its own core class and integration with `rfoMM`. 
 * **Class Definition & Management:**
     * Functions to define new classes, add properties to them, and inspect their structure.
     * *(Example from v0.1: `CREATE_CLASS()`, `ADD_PROPERTY$(class, property$, type$)`)*

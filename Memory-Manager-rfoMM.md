@@ -15,7 +15,9 @@
     * Replaces overlapping numeric RFO BASIC! IDs with unique string identifiers (e.g., "rfoMM(1)").
     * Each `MM_ADDRESS$` unambiguously identifies a specific structure instance and its type.
     * Use `MM_POINTER(MM_ADDRESS$)` to get the underlying numeric RFO BASIC! pointer when needed.
+
 * **Supported Data Types (v0.20):** "B" (Bundle), "SL" (String List), "NL" (Numeric List), "C" (Class Bundle), "O" (Object Bundle).
+
 * **Lifecycle Management:**
     * `MM_DELETE(MM_ADDRESS$)` removes the address from tracking, clears the RFO BASIC! structure, and makes its numeric pointer available for recycling.
     * `MM_CREATE$(type$)` reuses recycled pointers when available, promoting efficient resource use.

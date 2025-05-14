@@ -1,7 +1,8 @@
 # Welcome to the Project Nebula Wiki!
 
-![Project Nebula Icon](https://github.com/getXzooted/Nebula/blob/affef4198475e9e1a2795600052deac8d7716d3e/DATA/Nebula.png)
 **"From the Stardust of RFO BASIC!, new applications are born in the Nebula."**
+
+![Project Nebula Icon](https://github.com/getXzooted/Nebula/blob/affef4198475e9e1a2795600052deac8d7716d3e/DATA/Nebula.png)
 
 This wiki serves as the central knowledge base for Project Nebula, an ambitious, evolving runtime engine and development environment for **RFO BASIC!**.
 

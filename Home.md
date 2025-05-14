@@ -12,7 +12,7 @@ Our vision for Project Nebula is to create a powerful, integrated environment th
 * To guide users and potential contributors (in the future).
 
 **Navigate the Wiki:**
-* [[About Project Nebula](https://github.com/getXzooted/Nebula/wiki/About%E2%80%90Project%E2%80%90Nebula)]
+* [[About Project Nebula](https://github.com/getXzooted/Nebula/wiki/About-Project-Nebula)]
 * [[Memory Management (rfoMM)](https://github.com/getXzooted/Nebula/wiki/Memory%E2%80%90Manager%E2%80%90rfoMM)]
 * [[Object-Oriented Programming (rfOOP)]]
 * [[Getting Started with Project Nebula]] (Coming Soon)

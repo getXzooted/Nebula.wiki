@@ -1,6 +1,6 @@
 # Object-Oriented Programming (`rfOOP`)
 
-The `rfOOP` (RetroForth Object-Oriented Programming) library, also referred to as the Object-Oriented Library (OOL), is a core pillar of Project Nebula. Its aim is to introduce and integrate object-oriented paradigms into RFO BASIC!, empowering developers to write more modular, reusable, and maintainable code.
+The `rfOOP` Framework is a core pillar of Project Nebula. Its aim is to introduce and integrate object-oriented paradigms into RFO BASIC!, empowering developers to write more modular, reusable, and maintainable code. The goal is to implement OOP concepts in a way that highlights the unique style of Basic as a Language, not to turn everything into an object.  
 
 **Current Status:** Version 2.0 is under active development. The concepts outlined here are based on foundational work (v0.1) and the goals for the current development cycle.
 

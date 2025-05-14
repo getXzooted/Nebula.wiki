@@ -38,4 +38,4 @@
     * `MM_DELETE(MM_ADDRESS$)`: Deletes/recycles a managed structure.
     * `MM_KEYS$(MM_ADDRESS$)`: Gets bundle keys as a new managed list.
 
-Refer to the [[https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/API_CHEAT_SHEET.pdf]] for a quick function reference or the [[https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/FULL_DOCUMENTATION.pdf]] for complete details.
+Refer to the [[API Cheat Sheet](https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/API_CHEAT_SHEET.pdf)] for a quick function reference or the [[Full Documentation](https://github.com/getXzooted/Nebula/blob/e9dd7b703722cdf864612570d1a4c83a82604708/PROJECTS/rfoMM/DOCS/FULL_DOCUMENTATION.pdf)] for complete details.

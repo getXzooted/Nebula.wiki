@@ -2,10 +2,11 @@
 
 **"From the Stardust of RFO BASIC!, new applications are born in the Nebula."**
 
-![Project Nebula Icon](https://github.com/getXzooted/Nebula/blob/affef4198475e9e1a2795600052deac8d7716d3e/DATA/Nebula.png)
 
 This wiki serves as the central knowledge base for Project Nebula, an ambitious, evolving runtime engine and development environment for **RFO BASIC!**.
 
+
+![Project Nebula Icon](https://github.com/getXzooted/Nebula/blob/affef4198475e9e1a2795600052deac8d7716d3e/DATA/Nebula.png)
 Our vision for Project Nebula is to create a powerful, integrated environment that significantly expands the capabilities of RFO BASIC!, making it easier to build more complex, robust, and modern applications on Android. The ultimate goal is a single, cohesive Android Application Package (APK) that provides developers with a comprehensive suite of tools and an enhanced runtime.
 
 **Purpose of this Wiki:**
